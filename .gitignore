@@ -1,0 +1,11 @@
+.env
+venv/
+node_modules/
+.next/
+__pycache__/
+*.pyc
+*.db
+dump.rdb
+backend/data/vectorstore/
+backend/data/cache/
+backend/redis/
